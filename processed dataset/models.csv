@@ -1,0 +1,29 @@
+model,accuracy,precision,recall,type,feature,importance
+GBT,0.9003865319238114,0.892,0.9,baseline,,
+DT,0.8947981185675034,0.885,0.895,baseline,,
+RF,0.8923299026684673,0.887,0.892,baseline,,
+LR,0.858892562753225,0.802,0.859,baseline,,
+LR,0.8598239649792763,,,tuned,,
+DT,0.8946118381222931,,,tuned,,
+RF,0.8897685465468262,,,tuned,,
+GBT,0.9002468215899035,,,tuned,,
+RF,,,,feature_importance,Primary Type_idx,0.8019357973414402
+RF,,,,feature_importance,Beat_idx,0.09236791309555399
+RF,,,,feature_importance,month,0.056098901531333616
+RF,,,,feature_importance,Location Description_idx,0.018809676075868687
+RF,,,,feature_importance,Community Area_idx,0.011248757265379708
+RF,,,,feature_importance,District_idx,0.009810470055896407
+RF,,,,feature_importance,hour,0.007141941892471035
+RF,,,,feature_importance,is_night,0.0021757746353390527
+RF,,,,feature_importance,dayofweek,0.00036798685052119275
+RF,,,,feature_importance,is_weekend,4.278125619616167e-05
+GBT,,,,feature_importance,Primary Type_idx,0.45272972593841526
+GBT,,,,feature_importance,Beat_idx,0.3100507708078524
+GBT,,,,feature_importance,Location Description_idx,0.18866978784850913
+GBT,,,,feature_importance,month,0.03378796699437331
+GBT,,,,feature_importance,Community Area_idx,0.008731809705064028
+GBT,,,,feature_importance,hour,0.00427438371750769
+GBT,,,,feature_importance,is_night,0.0012575219552844934
+GBT,,,,feature_importance,District_idx,0.00030755600783272216
+GBT,,,,feature_importance,is_weekend,0.00019047702516078756
+GBT,,,,feature_importance,dayofweek,0.0
